@@ -1,0 +1,6 @@
+train/work_dirs
+train/__pycache__
+eval/segment_anything_training/__pycache__
+eval/result
+**.pyc
+**.out

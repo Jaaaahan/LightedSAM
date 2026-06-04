@@ -1,0 +1,4 @@
+torchsummary
+scikit-image
+opencv-python
+tqdm
